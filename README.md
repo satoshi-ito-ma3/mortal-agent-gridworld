@@ -177,4 +177,17 @@ Companion white paper: *Why Intelligence Requires Death: The MA³ Framework* (ar
 
 ## License
 
-MIT License. See [LICENSE](LICENSE).
+This project is licensed under the Apache License 2.0 - see the LICENSE file for details.
+
+Note: Commits prior to 2026-05-01 (commit fbec966) were released under MIT License. From 2026-05-01 onwards, all new contributions are under Apache License 2.0.
+
+## About
+
+MA³ (Mortal Agent Architecture) is created and maintained by Satoshi Ito.
+
+- White paper: https://doi.org/10.5281/zenodo.19486026
+- Contact: itosatoshi1248@gmail.com
+
+For collaboration, consulting, speaking opportunities, or commercial partnership inquiries, please reach out via email.
+
+Copyright © 2026 Satoshi Ito.
